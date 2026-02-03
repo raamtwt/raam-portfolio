@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# craft components (local only)
+/components/crafts/
+/lib/craft.ts
+/components/ui/craft-demo.tsx
+/components/ui/craft-video-card.tsx
