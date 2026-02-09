@@ -9,19 +9,19 @@ const Work = () => {
           {works.map((work, idx) => (
             <div key={idx} className="flex items-center justify-between flex-1">
               <div className="flex items-center justify-center gap-3">
-                <div className="size-12 rounded-[10px] shadow-outer bg-orange" />
+                <div className="size-12 rounded-[10px] shadow-custom bg-orange-1" />
                 <div className="flex flex-col items-start">
                   <p className="font-semibold text-sm">
                     {work.name}
                   </p>
-                  <p className="font-normal text-gray4 text-sm">{work.role}</p>
+                  <p className="font-normal text-gray-11 text-sm">{work.role}</p>
                 </div>
               </div>
               <div className="flex flex-col items-end">
                 <p className="font-semibold text-sm">
                   {work.from} - {work.to}
                 </p>
-                <p className="font-normal text-gray4 text-sm">{work.place}</p>
+                <p className="font-normal text-gray-11 text-sm">{work.place}</p>
               </div>
             </div>
           ))}

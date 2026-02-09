@@ -27,14 +27,14 @@ const ChromeTabs = () => {
           >
             <div className="flex items-center justify-center gap-x-6">
               <div className="flex items-center gap-x-2">
-                <div className={`h-2 w-2 rounded-full bg-[#ff5800]`}></div>
+                <div className={`size-2 rounded-full bg-orange-1`}></div>
                 {tab.label}
               </div>
               <Cancel className="size-2" />
             </div>
           </button>
           <div className="absolute -right-[1px] top-1.5">
-            <div className="h-3 w-[1.5px] rounded-[2px] bg-gray-300" />
+            <div className="h-3 w-[1.5px] rounded-[2px] bg-gray-5" />
           </div>
           {activeTab === tab.id && (
             <motion.div

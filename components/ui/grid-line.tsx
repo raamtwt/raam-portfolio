@@ -7,7 +7,7 @@ const GridLine = ({ axis = "horizontal" }: GridLineProps) => {
   return (
     <div
       aria-hidden="true"
-      className={`${isHorizontal ? "w-full h-px" : "h-full w-px"} text-stroke`}
+      className={`${isHorizontal ? "w-full h-px" : "h-full w-px"} text-gray-7`}
     >
       <svg className="block w-full h-full overflow-visible">
         <line

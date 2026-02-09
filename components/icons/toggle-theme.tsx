@@ -11,7 +11,7 @@ const AnimatedThemeIcon = ({
     width="100%"
     height="100%"
     viewBox="0 0 24 24"
-    color="var(--color-gray4)"
+    color="var(--color-gray-11)"
     fill="none"
     strokeWidth="2"
     strokeLinecap="round"
@@ -41,7 +41,7 @@ const AnimatedThemeIcon = ({
     <motion.circle
       cx="12"
       cy="12"
-      fill="var(--color-gray4)"
+      fill="var(--color-gray-11)"
       mask="url(#myMask2)"
       initial={false}
       animate={{ r: isDark ? "9" : "5" }}

@@ -185,24 +185,24 @@ const Contact = () => {
       <div className="p-3 rounded-[8px] bento-inner">
         <div className="text-xl text-start font-bold mb-4">Contact</div>
         <div className="flex items-center justify-center">
-          <div className="relative w-full max-w-[600px] h-[500px] mb-10 bg-gray9 shadow-inner rounded-[12px] overflow-hidden flex flex-col">
+          <div className="relative w-full max-w-[600px] h-[500px] mb-10 shadow-custom rounded-[12px] overflow-hidden flex flex-col">
             {/* iOS header */}
-            <div className="bg-gray10 backdrop-blur-md sticky top-0 z-10 border-b border-gray4/20 px-6 py-4 flex max-sm:flex-col items-center sm:justify-between">
+            <div className="bg-gray-5 backdrop-blur-md sticky top-0 z-10 border-b border-gray-6 px-6 py-4 flex max-sm:flex-col items-center sm:justify-between">
               <Image
                 src={CONFIG.botAvatar}
                 alt="raam"
                 width={32}
                 height={32}
+                aria-hidden="true"
                 className="rounded-full object-cover bg-background overflow-hidden mb-2 shadow-sm sm:hidden "
               />
               <div className="text-center">
-                <h2 className="text-sm font-semibold text-gray4">
-                  To:{" "}
-                  <span className="text-foreground/80">{CONFIG.botName}</span>
+                <h2 className="text-sm font-semibold text-gray-11">
+                  To: <span className="text-foreground">{CONFIG.botName}</span>
                 </h2>
               </div>
               <div className="max-sm:hidden">
-                <Information className="text-gray4" />
+                <Information className="text-gray-11" />
               </div>
             </div>
 
@@ -235,7 +235,7 @@ const Contact = () => {
               {/* Typing animation */}
               {isTyping && (
                 <div className="flex justify-start animate-in fade-in slide-in-from-bottom-2 duration-300">
-                  <div className="relative px-4 py-3 rounded-4xl corner-squircle bg-gray5 flex items-center space-x-1 w-16 h-10 ml-2">
+                  <div className="relative px-4 py-3 rounded-4xl corner-squircle bg-gray-4 flex items-center space-x-1 w-16 h-10 ml-2">
                     <svg
                       aria-hidden="true"
                       width="25"
@@ -243,16 +243,16 @@ const Contact = () => {
                       viewBox="0 0 25 13"
                       fill="none"
                       xmlns="http://www.w3.org/2000/svg"
-                      className="absolute bottom-0 -left-[8px] w-5 h-5 text-gray5"
+                      className="absolute bottom-0 -left-[8px] w-5 h-5 text-gray-4"
                     >
                       <path
                         d="M10.427 -9.92309e-05C15.1245 1.61813 19.9062 2.21741 24.6146 1.688C20.5159 7.64598 15.0279 11.5739 8.58115 12.4897C5.7054 12.8983 2.82361 12.6813 -3.50703e-05 11.9118C4.21535 9.30399 7.75487 5.18574 10.427 -9.92309e-05Z"
                         fill="currentColor"
                       />
                     </svg>
-                    <div className="size-2 rounded-full bg-gray-400 animate-bounce [animation-delay:-0.3s]"></div>
-                    <div className="size-2 rounded-full bg-gray-400 animate-bounce [animation-delay:-0.15s]"></div>
-                    <div className="size-2 rounded-full bg-gray-400 animate-bounce"></div>
+                    <div className="size-2 rounded-full bg-gray-11 animate-bounce [animation-delay:-0.3s]"></div>
+                    <div className="size-2 rounded-full bg-gray-11 animate-bounce [animation-delay:-0.15s]"></div>
+                    <div className="size-2 rounded-full bg-gray-11 animate-bounce"></div>
                   </div>
                 </div>
               )}
@@ -265,10 +265,10 @@ const Contact = () => {
               <div className="flex items-end gap-3 max-w-full">
                 <div className="flex gap-3 pb-3 ">
                   <a href={CONFIG.links.mail}>
-                    <Mail className="text-gray4 w-5 h-5" />
+                    <Mail className="text-gray-11 size-5" />
                   </a>
                   <a href={CONFIG.links.twitter}>
-                    <X className="text-gray4 w-5 h-5" />
+                    <X className="text-gray-11 size-5" />
                   </a>
                 </div>
 
@@ -281,15 +281,15 @@ const Contact = () => {
                     value={inputValue}
                     onChange={(e) => setInputValue(e.target.value)}
                     placeholder="iMessage"
-                    className="w-full bg-gray9 rounded-full border-[1.5px] border-gray4/20 text-foreground text-base py-2 pl-4 pr-10 focus:outline-none focus:border-gray4/40 focus:ring-0 placeholder:text-gray4"
+                    className="w-full bg-gray-1 rounded-full border border-gray-6 text-foreground text-base py-2 pl-4 pr-10 focus:outline-none focus:border-gray-9 focus:ring-0 placeholder:text-gray-11"
                   />
                   <button
                     type="submit"
                     disabled={!inputValue.trim()}
                     className={`absolute right-1.5 p-1.5 rounded-full transition-all duration-200 ${
                       inputValue.trim()
-                        ? "bg-[#007AFF] text-white hover:bg-blue-600"
-                        : "bg-gray7 text-gray4 cursor-not-allowed"
+                        ? "bg-blue-1 text-gray-1 hover:bg-blue-1/50"
+                        : "bg-gray-1 shadow-custom text-gray-11 cursor-not-allowed"
                     }`}
                   >
                     <ArrowUp className="size-4" />
@@ -322,8 +322,8 @@ function MessageBubble({
       <div
         className={`relative max-w-[75%] px-4 py-2 rounded-4xl corner-squircle leading-snug text-[17px] ${
           isBot
-            ? "bg-gray5 text-foreground ml-2"
-            : "bg-[#007AFF] text-white mr-2"
+            ? "bg-gray-4 text-foreground ml-2"
+            : "bg-blue-1 text-white mr-2"
         }`}
       >
         {isBot && (
@@ -334,7 +334,7 @@ function MessageBubble({
             viewBox="0 0 25 13"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="absolute bottom-0 -left-[8px] w-5 h-5 text-gray5"
+            className="absolute bottom-0 -left-[8px] w-5 h-5 text-gray-4"
           >
             <path
               d="M10.427 -9.92309e-05C15.1245 1.61813 19.9062 2.21741 24.6146 1.688C20.5159 7.64598 15.0279 11.5739 8.58115 12.4897C5.7054 12.8983 2.82361 12.6813 -3.50703e-05 11.9118C4.21535 9.30399 7.75487 5.18574 10.427 -9.92309e-05Z"
@@ -351,28 +351,22 @@ function MessageBubble({
               viewBox="0 0 25 13"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
-              className="absolute bottom-0 -right-[8px] w-5 h-5"
+              className="absolute bottom-0 -right-[8px] size-5 text-blue-1"
             >
               <path
                 d="M14.1877 -9.92309e-05C9.49028 1.61813 4.70857 2.21741 0.000189434 1.688C4.09886 7.64598 9.58689 11.5739 16.0336 12.4897C18.9093 12.8983 21.7911 12.6813 24.6148 11.9118C20.3994 9.30399 16.8599 5.18574 14.1877 -9.92309e-05Z"
-                fill="#007AFF"
+                fill="currentColor"
               />
             </svg>
           </>
         )}
         {isLastMessage && (
-          <div className="absolute -bottom-4 right-0 text-gray4 text-xs font-semibold">
+          <div className="absolute -bottom-4 right-0 text-gray-9 text-xs font-semibold">
             Delivered
           </div>
         )}
         {message.text}
       </div>
-      {/* <span className="absolute bottom-0 left-6 text-black text-sm opacity-0 group-hover:opacity-100 transition-opacity">
-        {message.timeStamp.toLocaleTimeString([], {
-          hour: "2-digit",
-          minute: "2-digit",
-        })}
-      </span> */}
     </div>
   );
 }

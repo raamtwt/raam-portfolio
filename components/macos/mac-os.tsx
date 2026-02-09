@@ -86,7 +86,7 @@ const MacOs = () => {
         src={macWallpaper}
         alt="macOS Wallpaper"
         fill
-        className="-z-10 object-cover object-center rounded-[12px]"
+        className="object-cover object-center rounded-[12px]"
         priority={true}
       />
       {/* Status bar for iphone */}
@@ -97,7 +97,7 @@ const MacOs = () => {
 
       {/* Current App preview */}
       <div
-        className={`relative mx-auto w-[500px] h-[340px] my-5 corner-squircle rounded-3xl bg-white hidden lg:flex lg:flex-col shadow-inner overflow-hidden`}
+        className={`relative mx-auto w-[500px] h-[340px] my-5 corner-squircle rounded-3xl bg-white hidden lg:flex lg:flex-col shadow-custom overflow-hidden`}
       >
         <div className="relative flex items-center justify-between p-2 corner-t-squircle rounded-t-[5px] bg-[#F1F3F4] backdrop-filter backdrop-blur-[2px] shadow-[0px_-2px_4px_0px_inset_rgba(0,0,0,0.2)] w-full h-[30px] font-sans">
           <div className="flex items-center gap-x-2">

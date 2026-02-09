@@ -71,7 +71,7 @@ const StatusBar = () => {
                     <p className="font-semibold text-white text-[11px]">
                       Starboy
                     </p>
-                    <p className="text-[9px] text-gray4">Weeknd</p>
+                    <p className="text-[9px] text-gray-11">Weeknd</p>
                     <div className="flex items-center gap-1 mt-1">
                       <Backward className="text-white size-3" />
                       <Play className="text-white size-3" />
@@ -89,7 +89,7 @@ const StatusBar = () => {
       <div className="flex-1 flex items-center justify-end">
         <div className="flex items-center justify-end gap-1.5 whitespace-nowrap">
           <Battery className="size-4" />
-          <Wifi className="size-4" />
+          <Wifi className="size-4 text-white" />
           <ControlCentreDropdown />
           <DateTime />
         </div>

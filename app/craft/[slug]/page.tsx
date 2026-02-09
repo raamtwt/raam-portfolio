@@ -48,10 +48,10 @@ export default async function CraftDetails({ params }: Props) {
               <Link
                 key={craft.slug}
                 href={`/craft/${craft.slug}`}
-                className={`text-sm font-medium ${
+                className={`text-sm font-semibold ${
                   craft.slug === resolvedParams.slug
                     ? "text-foreground"
-                    : "text-gray4/80 hover:text-gray4 transition-colors duration-200 ease-in-out"
+                    : "text-gray-9 hover:text-gray-11 transition-colors duration-200 ease-in-out"
                 } `}
               >
                 {craft.title}
@@ -65,16 +65,16 @@ export default async function CraftDetails({ params }: Props) {
           <h1 className="text-foreground text-lg font-semibold">
             {craft.title}
           </h1>
-          <p className="text-sm font-normal text-gray4">{craft.createdAt}</p>
+          <p className="text-sm font-normal text-gray-11">{craft.createdAt}</p>
         </div>
       </div>
       <section
-        className="w-full p-[2px] rounded-lg bg-gray10 border-[1px] border-gray7"
+        className="w-full p-[2px] rounded-lg shadow-custom"
         style={{ height: craft.height }}
       >
         <CraftDemo demoPath={craft.demoPath} />
       </section>
-      <hr className="my-10 text-gray7 h-[1px]" />
+      <hr className="my-10 text-gray-7 h-[1px]" />
       <footer className="w-full flex items-stretch justify-between flex-nowrap">
         {prev ? (
           <Link
@@ -85,7 +85,7 @@ export default async function CraftDetails({ params }: Props) {
               <span className="absolute flex items-center justify-center opacity-0 -left-2 group-hover:-left-1 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 ease-in-out [text-box-trim:trim-both] [text-box-edge:cap_alphabetic]">
                 <ChevronLeft className="size-4" />
               </span>
-              <p className="font-semibold text-sm text-gray4 group-hover:translate-x-4 transition-all duration-300 ease-in-out [text-box-trim:trim-both] [text-box-edge:cap_alphabetic]">
+              <p className="font-semibold text-sm text-gray-11 group-hover:translate-x-4 transition-all duration-300 ease-in-out [text-box-trim:trim-both] [text-box-edge:cap_alphabetic]">
                 Previous
               </p>
             </span>
@@ -102,7 +102,7 @@ export default async function CraftDetails({ params }: Props) {
             className="flex flex-col items-end gap-1"
           >
             <span className="relative flex items-center gap-1 group">
-              <div className="font-semibold text-sm text-gray4 group-hover:-translate-x-4 transition-all duration-300 ease-in-out [text-box-trim:trim-both] [text-box-edge:cap_alphabetic]">
+              <div className="font-semibold text-sm text-gray-11 group-hover:-translate-x-4 transition-all duration-300 ease-in-out [text-box-trim:trim-both] [text-box-edge:cap_alphabetic]">
                 Next
               </div>
               <span className="absolute flex items-center justify-center opacity-0 -right-2 group-hover:-right-1 group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 ease-in-out [text-box-trim:trim-both] [text-box-edge:cap_alphabetic]">

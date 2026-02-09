@@ -6,7 +6,7 @@ export default function Page() {
   return (
     <div className="relative z-10 grid grid-cols-1 xl:grid-cols-10 gap-5 m-4 sm:m-5">
       
-      <div className="hidden xl:block absolute top-0 bottom-0 -left-[10px] -mt-4">
+      <div className="hidden xl:block absolute top-0 bottom-0 -left-[10px] -my-5">
         <GridLine axis="vertical" />
       </div>
 
@@ -14,7 +14,7 @@ export default function Page() {
         <ShowcaseSection />
       </div>
 
-      <div className="hidden xl:block absolute top-0 bottom-0 left-92 -mt-4">
+      <div className="hidden xl:block absolute top-0 bottom-0 left-91 -my-5">
         <GridLine axis="vertical" />
       </div>
 
@@ -22,7 +22,7 @@ export default function Page() {
         <ProfileSection />
       </div>
 
-      <div className="hidden xl:block absolute top-0 bottom-0 -right-[10px] -mt-4">
+      <div className="hidden xl:block absolute top-0 bottom-0 -right-[10px] -my-5">
         <GridLine axis="vertical" />
       </div>
 

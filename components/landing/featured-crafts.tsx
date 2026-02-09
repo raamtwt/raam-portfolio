@@ -56,7 +56,7 @@ const VideoPlayer = ({ feat }: { feat: Featured }) => {
     <button
       onClick={togglePlayPause}
       aria-label={`${isPlaying ? "Play video" : "Pause video"}`}
-      className="relative w-full group overflow-hidden rounded-[8px] shadow-outer"
+      className="relative w-full group overflow-hidden rounded-[8px] shadow-custom"
       style={{ aspectRatio: feat.aspect }}
     >
       <motion.img
@@ -94,7 +94,7 @@ const VideoPlayer = ({ feat }: { feat: Featured }) => {
               transition={{ duration: 0.15, ease: [0.4, 0, 0.2, 1] }}
               className="flex items-center justify-center"
             >
-              <Pause className="w-8 h-8 text-white" />
+              <Pause className="size-8 text-white" />
             </motion.div>
           ) : (
             <motion.div
@@ -105,7 +105,7 @@ const VideoPlayer = ({ feat }: { feat: Featured }) => {
               transition={{ duration: 0.15, ease: [0.4, 0, 0.2, 1] }}
               className="flex items-center justify-center"
             >
-              <Play className="w-8 h-8 text-white ml-[3px]" />
+              <Play className="size-8 text-white ml-[3px]" />
             </motion.div>
           )}
         </AnimatePresence>
@@ -130,11 +130,11 @@ const FeaturedCrafts = () => {
       <div className="p-3 bento-inner rounded-[8px]">
         <div className="flex flex-wrap items-center justify-between mb-4">
           <Link href="/craft">
-            <h2 className="text-xl text-start font-bold hover:text-orange transition-colors duration-200 cursor-pointer">
+            <h2 className="text-xl text-start font-bold cursor-pointer">
               Crafts
             </h2>
           </Link>
-          <p className="px-2 py-0.5 rounded-md bg-orange/10 text-orange font-semibold text-[11px] tracking-wide shadow-outer">
+          <p className="px-2 py-0.5 rounded-md bg-orange-1/10 text-orange-1 font-semibold text-[11px] tracking-wide shadow-custom">
             FEATURED
           </p>
         </div>
@@ -143,11 +143,14 @@ const FeaturedCrafts = () => {
             <div key={feat.title} className="w-full p-1">
               <VideoPlayer feat={feat} />
               <div className="mt-2 flex flex-col gap-0.5">
-                <Link href={`${feat.link}`} className="inline-flex items-center gap-0.5">
+                <Link
+                  href={`${feat.link}`}
+                  className="inline-flex items-center gap-0.5"
+                >
                   <h2 className="font-semibold text-lg">{feat.title}</h2>
                   <ChevronRight className="select-none size-4.5" />
                 </Link>
-                <p className="text-sm text-gray4 leading-relaxed">
+                <p className="text-sm text-gray-11 leading-relaxed">
                   {feat.description}
                 </p>
               </div>

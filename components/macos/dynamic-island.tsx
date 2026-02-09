@@ -70,7 +70,7 @@ const SpotifyExpanded = () => (
       <div className=" flex-1 flex items-center justify-between px-2 gap-[21px]">
         <div className="leading-4">
           <h2 className="font-semibold text-[16px]">Starboy</h2>
-          <p className="text-sm text-gray4">The Weeknd</p>
+          <p className="text-sm text-gray-11">The Weeknd</p>
         </div>
         <motion.div>
           <Audio className="w-[26px] h-[18px]" />
@@ -78,11 +78,11 @@ const SpotifyExpanded = () => (
       </div>
     </div>
     <div className="w-[351px] h-[18px] flex items-center gap-[9px] px-4 mx-auto">
-      <div className="text-[12px] text-gray4">1:45</div>
-      <div className="relative w-full h-[6.5px] p-1 bg-gray4 rounded-full">
+      <div className="text-[12px] text-gray-11">1:45</div>
+      <div className="relative w-full h-[6.5px] p-1 bg-gray-11 rounded-full">
         <div className="absolute inset-0 w-1/4 h-full p-1 bg-white1 rounded-full"></div>
       </div>
-      <div className="text-[12px] text-gray4">3:50</div>
+      <div className="text-[12px] text-gray-11">3:50</div>
     </div>
     <div className="flex items-center justify-center w-[351px] h-[44px] px-8 gap-x-8 text-white1">
       <Heart className="w-[24px] h-[24px]" />

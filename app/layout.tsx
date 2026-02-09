@@ -32,7 +32,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <ThemeProvider attribute="class" enableSystem defaultTheme="system">
-          <div className="flex flex-col mx-auto mb-20 min-h-screen max-w-[1440px] bg-background">
+          <div className="flex flex-col mx-auto min-h-screen max-w-[1440px]">
             <main>{children}</main>
             <Dock />
           </div>

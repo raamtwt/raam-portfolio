@@ -165,7 +165,7 @@ export default function SpotifyPlayer() {
                   placeholder="blur"
                 />
               </motion.div>
-              <p className="mt-4 text-lg font-semibold text-gray4">{error}</p>
+              <p className="mt-4 text-lg font-semibold text-gray-11">{error}</p>
             </div>
           </motion.div>
         ) : data ? (
@@ -173,7 +173,7 @@ export default function SpotifyPlayer() {
             <motion.div
               key="player"
               layoutId="spotify-player"
-              className="relative group w-full h-[260px] rounded-[12px] max-sm:mb-5 p-4 bg-gray8 content-shadow overflow-hidden"
+              className="relative group w-full h-[260px] rounded-[12px] max-sm:mb-5 p-4 content-shadow overflow-hidden"
             >
               <motion.div
                 className="absolute inset-0 rounded-[12px] overflow-hidden border-2 border-white bg-white/50 shadow-[1px_1px_4px_rgba(0,0,0,0.2),-1px_-1px_4px_rgba(0,0,0,0.2)] hover:shadow-[2px_2px_8px_1px_rgba(0,0,0,0.2),-2px_-2px_8px_1px_rgba(0,0,0,0.2)]"
@@ -206,7 +206,7 @@ export default function SpotifyPlayer() {
                 >
                   {data.title}
                 </a>
-                <p className="text-gray-300 text-sm truncate">{data.artist}</p>
+                <p className="text-gray-8 text-sm truncate">{data.artist}</p>
               </motion.div>
               <div className="absolute bottom-4.5 inset-x-0 w-full">
                 <div className="relative flex flex-col px-4 items-center justify-center">
@@ -223,10 +223,10 @@ export default function SpotifyPlayer() {
                     <Slider.Thumb className="block size-3.5 rounded-full bg-red-300 shadow hover:scale-125 focus:outline-none focus:ring-2 focus:ring-white/70 transition-transform" />
                   </Slider.Root>
                   <div className="mt-1 w-full flex items-center justify-between">
-                    <span className="text-[10px] text-gray-300 w-8 tabular-nums">
+                    <span className="text-[10px] text-gray-8 w-8 tabular-nums">
                       {formatTime(currentTime)}
                     </span>
-                    <span className="text-[10px] text-gray-300 w-8 text-right tabular-nums">
+                    <span className="text-[10px] text-gray-8 w-8 text-right tabular-nums">
                       {formatTime(duration)}
                     </span>
                   </div>
@@ -299,7 +299,7 @@ export default function SpotifyPlayer() {
                     >
                       {data.title}
                     </a>
-                    <p className="text-gray4 text-[12px] truncate">
+                    <p className="text-gray-11 text-[12px] truncate">
                       {data.artist}
                     </p>
                   </div>
@@ -307,21 +307,21 @@ export default function SpotifyPlayer() {
                 <div className="relative z-10 text-center mt-4">
                   {data.previewUrl ? (
                     <div className="py-1 px-2 rounded-full inline-flex items-center gap-8 liquid-shades-dynamic">
-                      <CheckFill className="text-gray4 size-6" />
-                      <Backward className="text-gray4 size-6" />
+                      <CheckFill className="text-gray-11 size-6" />
+                      <Backward className="text-gray-11 size-6" />
                       <button
                         onClick={() => {
                           togglePlay();
                           setIsExpanded(true);
                         }}
                       >
-                        <Play className="text-gray4 size-6" />
+                        <Play className="text-gray-11 size-6" />
                       </button>
-                      <Forward className="text-gray4 size-6" />
-                      <Radio className="text-gray4 size-6" />
+                      <Forward className="text-gray-11 size-6" />
+                      <Radio className="text-gray-11 size-6" />
                     </div>
                   ) : (
-                    <div className="text-center py-[5px] rounded-full border mt-2 liquid-shades-dynamic text-gray4">
+                    <div className="text-center py-[5px] rounded-full border mt-2 liquid-shades-dynamic text-gray-11">
                       Preview Unavailable
                     </div>
                   )}

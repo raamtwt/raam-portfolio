@@ -82,19 +82,19 @@ const routes: UrlRoute[] = [
   {
     type: "route",
     title: "Home",
-    icon: <Home className="text-gray4" />,
+    icon: <Home className="text-gray-11" />,
     href: "/",
   },
   {
     type: "route",
     title: "Craft",
-    icon: <Craft className="text-gray4" />,
+    icon: <Craft className="text-gray-11" />,
     href: "/craft",
   },
   {
     type: "route",
     title: "Projects",
-    icon: <Projects className="text-gray4" />,
+    icon: <Projects className="text-gray-11" />,
     href: "/projects",
   },
 ];
@@ -164,7 +164,7 @@ const AppLeDock = () => {
             const themedIcon: ThemeOption = {
               ...item,
               icon: (
-                <AnimatedThemeIcon isDark={isDark} className="text-gray4" />
+                <AnimatedThemeIcon isDark={isDark} className="text-gray-11" />
               ),
             };
 

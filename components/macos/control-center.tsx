@@ -52,26 +52,26 @@ const ControlCentreDropdown = () => {
                     {/* left grid slot */}
                     <div className="grid grid-rows-3 gap-1">
                       <div className="rounded-full flex items-center justify-center gap-2 liquid-shades">
-                        <button className="-ml-4 p-1 rounded-full bg-white1">
-                          <Wifi className="text-blue-500 size-6" />
+                        <button className="-ml-4 p-1 rounded-full bg-white">
+                          <Wifi className="text-blue-1 size-4" />
                         </button>
-                        <span className="text-[10px] font-semibold text-white1">
+                        <span className="text-[10px] font-semibold text-white">
                           Wi-Fi
                         </span>
                       </div>
                       <div className="flex items-center justify-center gap-2">
                         <button className="bg-white rounded-full p-3 shadow-[1px_1px_1px_inset_rgba(0,0,0,0.2),-1px_-1px_1px_inset_rgba(0,0,0,0.2)] ">
-                          <Bluetooth className="text-blue-500 w-4 h-4" />
+                          <Bluetooth className="text-blue-1 size-4" />
                         </button>
                         <button className="bg-white rounded-full p-3 shadow-[1px_1px_1px_inset_rgba(0,0,0,0.2),-1px_-1px_1px_inset_rgba(0,0,0,0.2)]">
-                          <Airdrop className="text-blue-500 w-4 h-4" />
+                          <Airdrop className="text-blue-1 size-4" />
                         </button>
                       </div>
                       <div className="rounded-full flex items-center justify-center gap-2 liquid-shades">
                         <button className="-ml-4 p-1 rounded-full bg-white/20">
-                          <Sun className="w-4 h-4 text-white" />
+                          <Sun className="size-4 text-white" />
                         </button>
-                        <span className="text-[10px] font-semibold text-white1">
+                        <span className="text-[10px] font-semibold text-white">
                           Focus
                         </span>
                       </div>
@@ -91,22 +91,22 @@ const ControlCentreDropdown = () => {
                             <p className="font-semibold text-white text-[9px]">
                               Starboy
                             </p>
-                            <p className="text-[8px] text-gray4">Weeknd</p>
+                            <p className="text-[8px] text-gray-11">Weeknd</p>
                           </div>
                           <div className="flex items-center gap-x-2 px-1">
-                            <Backward className="text-white1 w-3 h-3" />
-                            <Play className="text-white1 w-5 h-5" />
-                            <Forward className="text-white1 w-3 h-3" />
+                            <Backward className="text-white w-3 h-3" />
+                            <Play className="text-white w-5 h-5" />
+                            <Forward className="text-white w-3 h-3" />
                           </div>
                         </div>
                       </div>
                       <div className="row-span-1">
                         <div className="flex items-center justify-center gap-2">
                           <button className="liquid-shades  rounded-full p-3">
-                            <Battery className="text-white w-4 h-4" />
+                            <Battery className="text-white size-4" />
                           </button>
                           <button className="liquid-shades  rounded-full p-3">
-                            <ScreenMonitoring className="text-white w-4 h-4" />
+                            <ScreenMonitoring className="text-white size-4" />
                           </button>
                         </div>
                       </div>
@@ -115,7 +115,7 @@ const ControlCentreDropdown = () => {
 
                   <div className="rounded-[18px] w-[190px] p-2 pb-3 liquid-shades ">
                     <div className="flex flex-col">
-                      <p className="text-[10px] text-white1 mb-1">Display</p>
+                      <p className="text-[10px] text-white mb-1">Display</p>
                       <MacOSSlider value={volume} onValueChange={setVolume} />
                     </div>
                   </div>
